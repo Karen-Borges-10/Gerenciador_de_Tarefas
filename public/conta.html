@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="conta.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/conta.css">
+    <link rel="stylesheet" href="assets/conta_telefone.css">
+
+    <title>Sua Conta</title>
+</head>
+<body>
+
+    <header>
+       <h1>Gerenciador de Tarefas</h1>
+    </header>
+
+    <main>
+
+        <div class="imagem-perfil">
+            <i class="fa-solid fa-circle-user"></i>
+        </div>
+
+        <section class="informacoes-conta">
+
+            <h2>
+                <i class="fa-solid fa-user"></i>
+                Sua Conta
+            </h2>
+
+            <p>Aqui estão seus dados cadastrados:</p>
+
+            <div class="dados-usuario">
+
+                <div class="linha-dado">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Nome completo:</span>
+                    <strong id="nome"></strong>
+                </div>
+
+                <div class="linha-dado">
+                    <i class="fa-solid fa-at"></i>
+                    <span>Nome de usuário:</span>
+                    <strong id="usuario"></strong>
+                </div>
+
+                <div class="linha-dado">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>E-mail:</span>
+                    <strong id="email"></strong>
+                </div>
+
+                <div class="linha-dado">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <span>Data de nascimento:</span>
+                    <strong id="data-nascimento"></strong>
+                </div>
+
+            </div>
+
+            <a href="index.html" class="voltar">
+                <i class="fa-solid fa-arrow-left"></i>
+                Voltar para a página principal
+            </a>
+
+            <a href="logout.php" class="sair">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Sair da conta
+            </a>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

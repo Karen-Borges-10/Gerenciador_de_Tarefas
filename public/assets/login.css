@@ -1,0 +1,179 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f5f3ff;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #171044;
+}
+
+/* CABEÇALHO */
+header {
+    grid-area: header;
+    padding: 10px;
+    background-color: rgb(105, 22, 182);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+
+    img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+    }
+}
+
+/* ÁREA PRINCIPAL */
+main {
+    min-height: calc(100vh - 65px);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 23px 15px 30px;
+}
+
+/* CARTÃO DE LOGIN */
+#login {
+    width: 540px;
+    max-width: 100%;
+    padding: 24px 30px 12px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 2px 12px rgba(35, 20, 80, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+/* TÍTULO E ÍCONE */
+#card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+#card > i {
+    font-size: 62px;
+    color: rgb(105, 22, 182);
+    margin-bottom: 10px;
+}
+
+#card h1 {
+    font-size: 29px;
+    margin-bottom: 8px;
+    color: #171044;
+}
+
+#card p {
+    font-size: 17px;
+    color: #51466f;
+}
+
+/* CAMPOS */
+.grupo {
+    display: flex;
+    flex-direction: column;
+    margin-top: 12px;
+}
+
+.grupo label {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #171044;
+}
+
+.campo {
+    height: 40px;
+    border: 1px solid #c6bfd5;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    gap: 12px;
+}
+
+.campo:focus-within {
+    border-color: rgb(105, 22, 182);
+}
+
+.campo > i {
+    color: #8880ae;
+    font-size: 17px;
+}
+
+.campo input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 15px;
+    color: #171044;
+}
+
+.campo input::placeholder {
+    color: #77708e;
+    opacity: 1;
+}
+
+#mostrar-senha {
+    cursor: pointer;
+}
+
+/* BOTÃO ENTRAR */
+#entrar {
+    height: 43px;
+    margin-top: 16px;
+    border: none;
+    border-radius: 12px;
+    background-color: rgb(105, 22, 182);
+    color: white;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+#entrar:hover {
+    background-color: rgb(80, 16, 140);
+}
+
+/* LINHA DIVISÓRIA */
+#login hr {
+    border: none;
+    border-top: 1px solid #d5cfe0;
+    margin-top: 15px;
+}
+
+/* LINK VOLTAR */
+#voltar {
+    margin-top: 10px;
+    text-align: center;
+    text-decoration: none;
+    color: rgb(105, 22, 182);
+    font-size: 15px;
+    font-weight: bold;
+}
+
+#voltar i {
+    margin-right: 7px;
+}
+
+#voltar:hover {
+    color: rgb(80, 16, 140);
+}

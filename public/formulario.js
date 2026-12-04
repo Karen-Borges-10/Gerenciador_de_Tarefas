@@ -23,5 +23,13 @@ formulario.addEventListener('submit', async (event) => {
             data_nascimento: data_nascimento
         })
     });
-     resposta.textContent = JSON.stringify(await resultado.json(), null, 2);
+     
+    const dados = await resultado.json();
+
+    if (dados.sucesso) {
+        window.location.href = 'cadastro_concluido.html';
+    } else {
+        resposta.textContent = dados.mensagem;
+    }
+    
 });

@@ -36,7 +36,7 @@
         return isset($_SESSION['usuario']);
     }
 
-    function usuario_login(): void{
+    function exigir_login(): void{
         
         if(!usuario_autenticado()){
             header('Location: login.html');

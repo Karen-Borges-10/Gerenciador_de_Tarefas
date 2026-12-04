@@ -26,11 +26,19 @@
         font-size: 20px;
         line-height: 1.3;
     }
+    
 
-    #perfil img {
-        width: 35px;
-        height: 35px;
+    #login {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 5px;
         flex-shrink: 0;
+    }
+
+    #login p, #login a {
+        font-size: 12px;
+        white-space: nowrap;
     }
 
     /* Link para voltar */

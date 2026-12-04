@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/login.css">
+    <link rel="stylesheet" href="assets/login_telefone.css">
+    <script src="login.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Gerenciador de Tarefas</h1>
+    </header>
+
+     <main>
+        <form id="login">
+
+            <div id="card">
+                <i class="fa-solid fa-user-lock"></i>
+                <h1>Acesse sua conta</h1>
+                <p>Entre com seus dados para continuar.</p>
+            </div>
+
+            <div class="grupo">
+                <label for="usuario">Nome de usuário</label>
+                <div class="campo">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="usuario" name="usuario" placeholder="Digite seu nome de usuário" required>
+                </div>
+            </div>
+
+            <div class="grupo">
+                <label for="senha">Senha</label>
+                <div class="campo">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+                </div>
+            </div>
+
+            <button id="entrar" type="submit">
+                <i class="fa-solid fa-right-to-bracket"></i>
+                Entrar
+            </button>
+
+            <a href="index.html" id="voltar">
+                <i class="fa-solid fa-arrow-left"></i>
+                Voltar para a página principal
+            </a>
+
+            <p id="resposta"></p>
+
+        </form>
+    </main>
+</body>
+</html>

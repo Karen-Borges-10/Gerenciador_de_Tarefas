@@ -1,4 +1,4 @@
- function formatarData(data) {
+function formatarData(data) {
         const partes = data.split("-");
         return `${partes[2]}/${partes[1]}/${partes[0]}`;
     }
@@ -406,3 +406,51 @@ function carregarTarefas() {
     aplicar_filtros();
 }
 carregarTarefas();
+
+
+async function carregar_tema() {
+    try {
+        const resposta = await fetch('index.php');
+
+        const dados = await resposta.json();
+
+        if (!resposta.ok || !dados.sucesso) {
+            throw new Error('Não foi possível carregar os dados.');
+        }
+
+        if(!dados.autenticado) {
+            window.location.href = 'formulario.html';
+            return;
+        }
+
+        document.documentElement.dataset.tema = dados.tema;
+
+    } catch (erro) {
+        console.error('Erro ao carregar o tema e verificar o acesso:', erro);
+    }
+}
+
+const botao_tema = document.querySelector("#alterar_tema");
+
+botao_tema.addEventListener("click", async function() {
+    try {
+        const resposta = await fetch('tema.php', {
+            method: 'POST'
+        });
+
+        const dados = await resposta.json();   
+
+        if(!resposta.ok || !dados.sucesso) {
+            throw new Error('Não foi possível alterar o tema.');
+        }
+
+        document.documentElement.dataset.tema = dados.tema;
+        console.log('Tema recebido:', dados.tema);
+console.log('Tema aplicado:', document.documentElement.dataset.tema);
+
+    } catch (erro) {
+        console.error('Erro ao alterar o tema:', erro);
+    }
+});
+
+carregar_tema();

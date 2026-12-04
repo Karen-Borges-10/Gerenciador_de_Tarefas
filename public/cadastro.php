@@ -84,13 +84,7 @@
         exit;
     }
 
-    if(!salvar_registros($arquivo, $usuarios)){
-        echo json_encode([
-            'sucesso' => false,
-            'mensagem' => 'Não foi possível salvar o cadastro.'
-        ]);
-        exit;
-    }
+    iniciar_sessao_usuario($novo_usuario);
 
     echo json_encode([
         'sucesso' => true,

@@ -334,3 +334,20 @@ main{
     background-color: #fff0f0;
     color: #e34848;
 }
+
+/* TEMA CLARO */
+html[data-tema="claro"] {
+    color-scheme: light;
+    --cor-fundo: #ffffff;
+}
+
+/* TEMA ESCURO */
+html[data-tema="escuro"] {
+    color-scheme: dark;
+    --cor-fundo: #181818;
+}
+
+/* ALTERA SOMENTE O FUNDO DA PÁGINA */
+html[data-tema] body {
+    background-color: var(--cor-fundo);
+}
