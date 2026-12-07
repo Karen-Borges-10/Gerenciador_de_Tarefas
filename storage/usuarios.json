@@ -1,34 +1,3 @@
 [
-    {
-        "id": "6b0de3a567475",
-        "nome": "Karen Borges da Silva",
-        "email": "karenborgesdasilva831@gmail.com",
-        "usuario": "Karen-10",
-        "senha": "$2y$10$IvwRwNXsSX5\/AF8b\/tSJ..M3b3Jj80cy6pbzkzN6WM5VrfxDzGIqS",
-        "data_nascimento": "2005-12-03"
-    },
-    {
-        "id": "6b10565a94c1d",
-        "nome": "João Marcos",
-        "email": "karensilva.ch035@academico.ifsul.edu.br",
-        "usuario": "João-10",
-        "senha": "$2y$10$7f.Y.WGINkVEEtPQyIvthOyGgIyVeJvqG4brJoIwjWvBrVUlupJdW",
-        "data_nascimento": "1999-05-06"
-    },
-    {
-        "id": "6b1066b90a272",
-        "nome": "João Marcos borges",
-        "email": "karenborgessilva.ch035@academico.ifsul.edu.br",
-        "usuario": "João-8",
-        "senha": "$2y$10$hb8bNZYoFNmdDUTgFoqD2OeX\/sgV4or4Wz2rkXXFYI8WFaHl7aY02",
-        "data_nascimento": "1999-05-06"
-    },
-    {
-        "id": "6b1067ee0bbe3",
-        "nome": "sirly",
-        "email": "queembella0@gmail.com",
-        "usuario": "s09",
-        "senha": "$2y$10$pBq8GuWbjp8t9fE6YLziBO0Nt6ZMt8JI2sIDY7h9jBfjC1PouhMb6",
-        "data_nascimento": "1888-04-05"
-    }
+    
 ]

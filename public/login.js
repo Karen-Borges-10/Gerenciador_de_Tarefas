@@ -20,11 +20,13 @@ formulario.addEventListener("submit", async (event) => {
             })
         });
 
+        //Recebe a resposta do PHP e verifica se o login foi realizado com sucesso.
         const dados = await requisicao.json();
 
         if (dados.sucesso) {
             resposta.textContent = dados.mensagem;
 
+            //Aguarda 1,5 segundo antes de redirecionar o usuário para a conta.
             setTimeout(() => {
                 window.location.href = "conta.html";
             }, 1500);
