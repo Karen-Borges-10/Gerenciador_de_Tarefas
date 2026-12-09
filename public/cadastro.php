@@ -4,7 +4,7 @@
 
     header('content-Type: application/json; charset=utf-8');
 
-    //Verifica se a requisição foi enviada pelo método POST.
+    //Verifica se a requisição foi enviada pelo método POST. Caso erro, retorna uma mensagem de erro em formato JSON.
     if($_SERVER['REQUEST_METHOD'] !== 'POST'){
         echo json_encode([
             'sucesso' => false,
