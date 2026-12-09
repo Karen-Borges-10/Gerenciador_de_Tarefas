@@ -14,6 +14,7 @@
         exit;
     }
 
+    //Recebe os dados enviados pelo JavaScript e converte o JSON em array.
     $dados = json_decode(file_get_contents('php://input'), true);
 
     if(!is_array($dados)){
@@ -26,10 +27,11 @@
         exit;
     }
 
-    $usuario = $dados['usuario'];
-    $senha = $dados['senha'];
+    $usuario = $dados['usuario'] ?? '';
+    $senha = $dados['senha'] ?? '';
 
-    if($usuario === '' || $senha === ''){
+    if(!is_string($usuario) || !is_string($senha) ||
+        trim($usuario) === '' || $senha === ''){
         http_response_code(400);
         
         echo json_encode([
@@ -39,6 +41,9 @@
         exit;
     }
 
+    $usuario = trim($usuario);
+
+    //Busca o usuário cadastrado pelo nome de usuário ou pelo e-mail.
     $usuario_cadastrado = buscar_usuario_por_email_ou_usuario($usuario);
 
     if(!$usuario_cadastrado || !password_verify($senha, $usuario_cadastrado['senha'])){
@@ -51,6 +56,7 @@
         exit;
     }
 
+    //Inicia a sessão do usuário após a validação do login.
     iniciar_sessao_usuario($usuario_cadastrado);
 
     echo json_encode([

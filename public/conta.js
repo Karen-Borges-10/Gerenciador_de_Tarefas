@@ -6,6 +6,7 @@ async function carregar_conta() {
         if(!dados.sucesso) {
             alert(dados.mensagem);
 
+            //Verifica se o status da resposta é 401 (não autorizado) e redireciona para a página de login.
             if(resposta.status === 401) {
                 window.location.href = 'login.html';
             }

@@ -30,5 +30,21 @@
         "usuario": "s09",
         "senha": "$2y$10$pBq8GuWbjp8t9fE6YLziBO0Nt6ZMt8JI2sIDY7h9jBfjC1PouhMb6",
         "data_nascimento": "1888-04-05"
+    },
+    {
+        "id": "6b172efb5d8b4",
+        "nome": "Lisandra Borges da Silva",
+        "email": "shsdhd@gmail.com",
+        "usuario": "Lisa",
+        "senha": "$2y$10$VIrMMECse7tr2PXgaprIiejEjLRAWLdaniGhp0rmPqbZ8xxUK18N.",
+        "data_nascimento": "1980-05-10"
+    },
+    {
+        "id": "6b173395c4e46",
+        "nome": "hddjd",
+        "email": "djdjdj@gmail.com",
+        "usuario": "p",
+        "senha": "$2y$10$ylKEvd2xq822L2tsfv4WpOSB\/LZ0pH8Yx4GUmtCB1oejsZVtcXha6",
+        "data_nascimento": "3333-03-05"
     }
 ]

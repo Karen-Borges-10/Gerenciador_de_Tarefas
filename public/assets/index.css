@@ -351,3 +351,29 @@ html[data-tema="escuro"] {
 html[data-tema] body {
     background-color: var(--cor-fundo);
 }
+
+/* Mantém o formulário igual ao tema claro */
+html[data-tema] main #card {
+    color-scheme: light;
+    color: #000;
+    background-color: #f0f0f0;
+}
+
+/* Mantém os campos do formulário claros */
+html[data-tema] main #card input,
+html[data-tema] main #card select {
+    color-scheme: light;
+    color: #000;
+    background-color: #fff;
+}
+
+/* Mantém os cards das tarefas iguais ao tema claro */
+html[data-tema] .bloco {
+    color-scheme: light;
+    background-color: white;
+}
+
+/* Muda somente o título que fica fora dos cards */
+html[data-tema="escuro"] #lista-tarefas h2 {
+    color: white;
+}

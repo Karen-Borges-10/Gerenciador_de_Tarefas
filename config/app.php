@@ -1,6 +1,8 @@
 <?php
+
     declare(strict_types=1);
 
+    //Verifica se a conexão atual utiliza HTTPS.
     if(session_status() !== PHP_SESSION_ACTIVE) {
         ini_set('session.use_strict_mode', '1');
 
@@ -13,6 +15,7 @@
         ]);
     }
 
+    //Carrega os arquivos que contêm funcões utilizandas pelo sistema.
     require_once __DIR__ . '/../funcoes/geral.php';
     require_once __DIR__ . '/../funcoes/arquivos.php';
     require_once __DIR__ . '/../funcoes/autenticacao.php';

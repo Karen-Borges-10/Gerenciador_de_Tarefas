@@ -2,6 +2,7 @@
 
     require_once __DIR__ . '/../config/app.php';
 
+    //Verifica se o usuário está autenticado, para permitir o acesso aos dados da conta.
     if(!usuario_autenticado()){
         http_response_code(401);
 
@@ -12,10 +13,12 @@
         exit;
     }
 
+    //Recupera o ID do usuário armazenado na sessão e busca seus dados no arquivo JSON.
     $id_usuario = $_SESSION['usuario']['id'];
 
     $usuario = buscar_usuario_por_id($id_usuario);
 
+    //Verifica se o usuário foi encontrado, caso contrário retorna um erro 404.
     if(!$usuario){
         http_response_code(404);
 
